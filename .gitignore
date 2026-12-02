@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+.env*.local
+npm-debug.log*
+.DS_Store
+shots
+.taste-skill
+
+.env*
+!.env.example
+Inspire Xh1 Adaptive Active Noise Cancelling Headphones 100h Starlight Off-White _ Color_ Blue_Red_Tan_White _ Size_ Os.jpeg
